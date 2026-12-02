@@ -26,7 +26,7 @@ define( 'DB_NAME', 'wordpress' );
 define( 'DB_USER', 'ikorkut');
 
 /** Database password */
-define( 'DB_PASSWORD', '123');
+define( 'DB_PASSWORD', 'change_me_db_password');
 
 /** Database hostname */
 define( 'DB_HOST', 'mariadb' );
